@@ -33,6 +33,13 @@
 		"@angular/platform-server": "^20.3.0",
 		"@angular/router": "^20.3.0",
 		"@angular/ssr": "^20.3.8",
+    "@daffodil/commerce": "0.90.0",
+    "@daffodil/core": "^0.90.0",
+    "@daffodil/dev-tools": "^0.90.0",
+    "@daffodil/driver": "^0.90.0",
+    "@daffodil/external-router": "^0.90.0",
+    "@daffodil/navigation": "^0.90.0",
+    "@daffodil/product": "^0.90.0",
 		"rxjs": "~7.8.0",
 		"tslib": "^2.3.0"
 	},
